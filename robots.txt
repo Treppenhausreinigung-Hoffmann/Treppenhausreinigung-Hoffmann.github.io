@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://treppenhausreinigung-hoffmann.github.io/sitemap.xml
